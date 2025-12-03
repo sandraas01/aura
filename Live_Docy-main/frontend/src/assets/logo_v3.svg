@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background Papers -->
+  <g transform="translate(256, 256)">
+    <rect x="-200" y="-180" width="400" height="360" fill="#f472b6" transform="rotate(15)" rx="10" /> <!-- Pink -->
+    <rect x="-200" y="-180" width="400" height="360" fill="#facc15" transform="rotate(5)" rx="10" /> <!-- Yellow -->
+    <rect x="-200" y="-180" width="400" height="360" fill="#38bdf8" transform="rotate(-10)" rx="10" /> <!-- Blue -->
+    <rect x="-200" y="-180" width="400" height="360" fill="#fb923c" transform="rotate(-5)" rx="10" /> <!-- Orange -->
+  </g>
+
+  <!-- Notebook Cover -->
+  <rect x="56" y="56" width="400" height="400" rx="20" fill="#0f4c5c" />
+  
+  <!-- Pages -->
+  <rect x="76" y="76" width="170" height="360" fill="white" />
+  <rect x="266" y="76" width="170" height="360" fill="white" />
+  
+  <!-- Spine Shadow -->
+  <rect x="246" y="56" width="20" height="400" fill="#0a3542" />
+
+  <!-- Binder Rings -->
+  <g fill="#94a3b8">
+    <rect x="236" y="120" width="40" height="10" rx="5" />
+    <rect x="236" y="140" width="40" height="10" rx="5" />
+    
+    <rect x="236" y="240" width="40" height="10" rx="5" />
+    <rect x="236" y="260" width="40" height="10" rx="5" />
+    
+    <rect x="236" y="360" width="40" height="10" rx="5" />
+    <rect x="236" y="380" width="40" height="10" rx="5" />
+  </g>
+
+  <!-- Side Tabs -->
+  <path d="M436 100 h 20 a 5 5 0 0 1 5 5 v 40 a 5 5 0 0 1 -5 5 h -20 z" fill="#38bdf8" />
+  <path d="M436 160 h 20 a 5 5 0 0 1 5 5 v 40 a 5 5 0 0 1 -5 5 h -20 z" fill="#e879f9" />
+  <path d="M436 220 h 20 a 5 5 0 0 1 5 5 v 40 a 5 5 0 0 1 -5 5 h -20 z" fill="#facc15" />
+  <path d="M436 280 h 20 a 5 5 0 0 1 5 5 v 40 a 5 5 0 0 1 -5 5 h -20 z" fill="#fb923c" />
+
+  <!-- Pen -->
+  <g transform="translate(350, 280) rotate(-30)">
+    <!-- Body -->
+    <rect x="-10" y="-80" width="20" height="120" fill="#1e3a8a" rx="5" />
+    <!-- Cap/Clip -->
+    <rect x="-10" y="-80" width="20" height="40" fill="#1e40af" rx="5" />
+    <rect x="0" y="-75" width="4" height="30" fill="#fbbf24" rx="2" />
+    <!-- Tip -->
+    <path d="M-10 40 L 10 40 L 0 60 Z" fill="#fbbf24" />
+    <path d="M-3 55 L 3 55 L 0 60 Z" fill="#451a03" />
+  </g>
+
+</svg>

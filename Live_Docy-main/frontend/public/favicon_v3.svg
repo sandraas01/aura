@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Notebook Cover -->
+  <rect x="56" y="56" width="400" height="400" rx="60" fill="#0f4c5c" />
+  
+  <!-- Pages -->
+  <rect x="76" y="76" width="170" height="360" fill="white" />
+  <rect x="266" y="76" width="170" height="360" fill="white" />
+  
+  <!-- Spine -->
+  <rect x="246" y="56" width="20" height="400" fill="#0a3542" />
+
+  <!-- Binder Rings -->
+  <g fill="#94a3b8">
+    <rect x="236" y="120" width="40" height="10" rx="5" />
+    <rect x="236" y="250" width="40" height="10" rx="5" />
+    <rect x="236" y="380" width="40" height="10" rx="5" />
+  </g>
+
+  <!-- Pen -->
+  <g transform="translate(350, 280) rotate(-30)">
+    <rect x="-10" y="-80" width="20" height="120" fill="#1e3a8a" rx="5" />
+    <path d="M-10 40 L 10 40 L 0 60 Z" fill="#fbbf24" />
+  </g>
+</svg>
